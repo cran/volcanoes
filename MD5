@@ -1,0 +1,16 @@
+1e601135495d9d3e7048dc1c001144e7 *DESCRIPTION
+f0dd4debc098e0ccf14c2949236cd6a2 *LICENSE
+dc21c19f0d6968ee25d441b2cf46017d *NAMESPACE
+b9adfdfe4eaa4d2c68371f2ff208aaf6 *NEWS.md
+ef0dc76248143e68a7ce5c25ec4102e4 *R/data.R
+b4fe12876c37f8a22cde06e9701eecf0 *R/volcanoes-package.R
+6ebb6873c4d2438f6767e25fdcc83c75 *README.md
+cda002b66cef977f539307e3992a54b6 *data/eruptions.rda
+c1fd2eafe09b6f8ecb4936f3c9b73f27 *data/events.rda
+f3d8efecb864bda1d5584839635d4624 *data/volcanoes.rda
+50852dcdf5379702a7ed775d4a7f0ca0 *inst/WORDLIST
+7c09d66418325012cb383740d6f22aba *man/eruptions.Rd
+b5d3558d98771a31496f30928c1f2b62 *man/events.Rd
+1931df1d5e93ad443bb55a0c2aa3b092 *man/figures/logo.png
+e3e619bcf3624ac69b2b714e6f150208 *man/volcanoes-package.Rd
+56f35745deb03b6f1c8fe2cd78a0fe92 *man/volcanoes.Rd
